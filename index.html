@@ -88,8 +88,8 @@
 (function () {
   'use strict';
 
-  var COL_SRC = 'assets/bag_web.jpg';
-  var DEP_SRC = 'assets/depth.png';
+  var COL_SRC = 'bag_web.jpg';
+  var DEP_SRC = 'depth.png';
   var AMOUNT  = 0.030;   // сила параллакса в текстурных координатах
 
   var canvas = document.getElementById('gl');
@@ -112,7 +112,7 @@
     .catch(function () {
       // нет ассетов — пробуем хотя бы цветную картинку
       load(COL_SRC).then(function (img) { fallback(img); })
-                    .catch(function () { loader.innerHTML = '<div>Нет картинки assets/bag_web.jpg</div>'; });
+                    .catch(function () { loader.innerHTML = '<div>Нет картинки bag_web.jpg</div>'; });
     });
 
   /* ---------- WebGL ---------- */

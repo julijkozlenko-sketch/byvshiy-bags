@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; overscroll-behavior: none; }
+body { background: #e9e6df; color: #373930; font-family: Arial, sans-serif; }
+main { position: relative; width: 100%; height: 100%; height: 100dvh; overflow: hidden; }
+#scene { position: absolute; inset: 0; }
+canvas { display: block; width: 100%; height: 100%; touch-action: none; outline-offset: -4px; }
+#loading { position: absolute; z-index: 1; inset: 0; display: grid; place-content: center; padding: 32px; text-align: center; background: #e9e6df; font-size: 14px; line-height: 1.5; }
+#status { position: absolute; bottom: max(24px, env(safe-area-inset-bottom)); left: 16px; right: 16px; margin: 0; text-align: center; font-size: 12px; line-height: 1.5; pointer-events: none; }
+noscript { position: absolute; inset: 40% 24px auto; z-index: 2; text-align: center; }
